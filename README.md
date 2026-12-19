@@ -207,7 +207,7 @@ Gemini are told apart there too.
 
 ## Which agents it knows
 
-Twenty-seven vendors have a mark of their own:
+Twenty-eight vendors have a mark of their own:
 
 <!-- prettier-ignore -->
 | | | | |
@@ -326,7 +326,7 @@ terminal and reopen it. macOS keeps an extra cache: `killall fontd fontworker`, 
 Another font claimed the same Private Use Area — CJK fonts often do. The terminal must map the
 codepoints to `Herdr Agent Icons Max`; adding it as a fallback family is not enough. Ghostty /
 kitty: `herdr plugin action invoke hhdebb.herdr-radar.install-font` writes the map. Other
-terminals: map `U+E1A0–U+E1BA` and `U+E1C0–U+E1C5` by hand. Terminals with no codepoint map
+terminals: map `U+E1A0–U+E1BB` and `U+E1C0–U+E1C5` by hand. Terminals with no codepoint map
 (Windows Terminal, iTerm, Alacritty) have two ways out: use `dist/JetBrainsMonoHerdr-Regular.ttf`
 as the terminal font — JetBrains Mono with the icons patched in — or set `variant = "text"`
 (`prefix+,`), which draws every mark in plain Unicode. `variant = "auto"` cannot make this

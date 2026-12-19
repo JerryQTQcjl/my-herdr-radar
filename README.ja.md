@@ -198,7 +198,7 @@ Spaces 列も同じベンダー色を使うので、どのワークスペース�
 
 ## 対応するエージェント
 
-27 のベンダーが独自のマークを持っています：
+28 のベンダーが独自のマークを持っています：
 
 <!-- prettier-ignore -->
 | | | | |
@@ -288,7 +288,7 @@ exec claude "$@"
 別のフォントが同じ私用領域を主張しています（CJK フォントによくあります）。ターミナルは
 `Herdr Agent Icons Max` にコードポイント単位で割り当てる必要があり、フォールバックに加えるだけでは
 足りません。Ghostty / kitty：`herdr plugin action invoke hhdebb.herdr-radar.install-font` で書き込めます。
-それ以外：`U+E1A0–U+E1BA` と `U+E1C0–U+E1C5` を手で割り当ててください。コードポイント割り当ての
+それ以外：`U+E1A0–U+E1BB` と `U+E1C0–U+E1C5` を手で割り当ててください。コードポイント割り当ての
 ないターミナル（Windows Terminal、iTerm、Alacritty）は方法が 2 つあります。
 `dist/JetBrainsMonoHerdr-Regular.ttf` をターミナルのフォントにする（アイコンを埋め込んだ
 JetBrains Mono です）か、`variant = "text"`（`prefix+,`）にしてすべてのマークを通常の Unicode で

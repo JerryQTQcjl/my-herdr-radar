@@ -181,7 +181,7 @@ Spaces 那一列用的是同一套厂商色，所以在那边也分得出哪个�
 
 ## 支持哪些 agent
 
-二十七家有自己的标记：
+二十八家有自己的标记：
 
 <!-- prettier-ignore -->
 | | | | |
@@ -263,7 +263,7 @@ exec claude "$@"
 
 这段私有区被别的字体抢了，CJK 字体尤其常见。终端必须按码位映射到 `Herdr Agent Icons Max`，
 只加进 fallback 家族不够。Ghostty / kitty 跑一次 `herdr plugin action invoke hhdebb.herdr-radar.install-font`
-就写好了；其他终端手动映射 `U+E1A0–U+E1BA` 和 `U+E1C0–U+E1C5`。没有按码位映射能力的终端
+就写好了；其他终端手动映射 `U+E1A0–U+E1BB` 和 `U+E1C0–U+E1C5`。没有按码位映射能力的终端
 （Windows Terminal、iTerm、Alacritty）有两条路：改用 `dist/JetBrainsMonoHerdr-Regular.ttf`
 当主字体，它是打进了图标的 JetBrains Mono；或者设 `variant = "text"`（`prefix+,`），所有标记
 都用普通 Unicode 画。`variant = "auto"` 替你做不了这个选择：它只看得到字体装没装，看不到终端

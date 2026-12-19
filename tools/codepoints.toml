@@ -47,7 +47,12 @@ muse = "E1B9"
 # eyes and mouth cut out.
 crush = "E1BA"
 
-# Lifecycle states. E1BB-E1BF stays free for future vendor marks.
+# herdr-board (the kanban board TUI). It reports itself with
+# `herdr pane report-agent --agent board`, so the vendor key is `board`. Local
+# addition: a framed board with three cards in the first row and one below.
+board = "E1BB"
+
+# Lifecycle states. E1BC-E1BF stays free for future vendor marks.
 state_done = "E1C0"
 state_blocked = "E1C1"
 state_idle = "E1C2"
@@ -78,6 +83,10 @@ default = 1.20
 # per-glyph bounding-box fit lets it fill the cell's full height -- 36% taller
 # than the ring. Scale it so its height matches the ring's rendered 672 units.
 state_blocked = 0.88
+
+# Local: the board frame is a square, so the shared 1.20 leaves it visibly
+# smaller than the vendor marks beside it.
+board = 1.55
 
 # The idle ring marks all three freshness tiers and shares its row with the
 # title. At full size it competed with the text; two thirds reads as a
