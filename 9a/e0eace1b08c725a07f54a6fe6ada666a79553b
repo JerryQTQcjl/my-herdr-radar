@@ -1,0 +1,58 @@
+lib/palette.js
+  s_4ba7173d20141c::t_b46c370e56a6b3 79
+  s_8dbd08a923917c::t_8b19df0bb7fec0 80
+README.ja.md
+  s_6947dade904b5e::t_2231aed496cdf9 201,291
+README.md
+  s_6947dade904b5e::t_8f8f9778251c2f 210,329
+README.zh-CN.md
+  s_6947dade904b5e::t_d7d7687f8d39bf 184,266
+THIRD_PARTY_NOTICES.md
+  s_6947dade904b5e::t_130b892cbfc5f9 41,53
+assets/marks/board.svg
+  s_6947dade904b5e::t_54fa89de29dd0c 1-3
+lib/frame.js
+  s_6947dade904b5e::t_80fe3d1628e228 41-49,376-378,384-385,392,640
+lib/logos.js
+  s_6947dade904b5e::t_e0a574990a8451 45,132,175
+test/pin-board.test.js
+  s_6947dade904b5e::t_987fe97f4e6790 1-56
+tools/add_board_glyph.py
+  s_6947dade904b5e::t_28b2d5c7dc4288 1-50
+tools/codepoints.toml
+  s_6947dade904b5e::t_d6f129aca155ab 50-55,87-90
+tools/svg/board.svg
+  s_6947dade904b5e::t_7d30b79151962e 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ae0eace1b08c725a07f54a6fe6ada666a79553b",
+  "prompts": {},
+  "sessions": {
+    "s_4ba7173d20141c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a27675ce-a154-43d7-8aa9-29f26dbb4c55",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "jerry chan <chenjiali@ecqun.com>"
+    },
+    "s_6947dade904b5e": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "9305f4d5-f76e-4894-8adb-08929c3ebecb",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "jerry chan <chenjiali@ecqun.com>"
+    },
+    "s_8dbd08a923917c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b8aca39d-4fe3-4008-a411-a69baf0b23ef",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "jerry chan <chenjiali@ecqun.com>"
+    }
+  }
+}
